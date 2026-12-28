@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy · DuoBrowser</title>
+<meta name="description" content="DuoBrowser is a web browser for the folding iPhone Duo.">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<a class="brand" href="./"><img src="img/icon.png" alt="" width="40" height="40">DuoBrowser</a>
+<nav><a href="./">Overview</a><a href="privacy.html" aria-current="page">Privacy</a><a href="support.html">Support</a></nav>
+</header>
+<main>
+<h1>Privacy</h1>
+<p class="lead">Last updated 28 December 2026.</p>
+<p>DuoBrowser has no user accounts. It contains no analytics, no advertising code and no crash reporting. The developer runs no server that the app contacts, and receives no data from it.</p>
+
+<h2>Data kept on the device</h2>
+<p>The app stores the following on the phone, in its own storage.</p>
+<ul>
+<li>Open tabs, tab groups and the history of visited pages</li>
+<li>Bookmarks and the reading list</li>
+<li>Downloads</li>
+<li>Website data that sites store themselves, such as cookies</li>
+<li>The permissions granted to sites, and the app's settings</li>
+<li>The address details entered under Autofill</li>
+<li>Saved logins, which are kept in the iOS Keychain</li>
+</ul>
+<p>Settings, Clear Browsing Data removes history, website data and the other kinds listed there. Deleting the app removes its storage.</p>
+
+<h2>Private tabs</h2>
+<p>Private tabs use a separate store that is held in memory. Their history is not recorded, and their website data is discarded when they are closed.</p>
+
+<h2>iCloud</h2>
+<p>Bookmarks and the reading list are synchronised between a person's own devices through that person's iCloud account, using Apple's iCloud key-value storage. Apple's privacy policy applies to that storage. The developer has no access to it.</p>
+
+<h2>Connections the app makes</h2>
+<p>Opening a page connects to that website, as in any browser. Apart from that, the app connects to the services in this table.</p>
+<table>
+<thead><tr><th>Purpose</th><th>Service</th><th>What is sent</th></tr></thead>
+<tbody>
+<tr><td>Search suggestions</td><td>The search engine chosen in Settings (DuckDuckGo, Google, Bing, Ecosia, or one added by the user)</td><td>The text typed in the address bar. Suggestions can be switched off in Settings.</td></tr>
+<tr><td>Filter lists for the content blocker</td><td>The publishers of the lists in use, among them github.com, ublockorigin.github.io, cdn.jsdelivr.net, easylist.to and filters.adtidy.org</td><td>A download request. No browsing data.</td></tr>
+<tr><td>Tracker list for tracking protection</td><td>Disconnect's list, downloaded from raw.githubusercontent.com</td><td>A download request. No browsing data.</td></tr>
+<tr><td>Translation models</td><td>Mozilla's settings and download servers</td><td>A download request for the language pair. The page text stays on the device.</td></tr>
+<tr><td>Extensions</td><td>api.github.com, github.com and addons.mozilla.org</td><td>A request for the list of releases and the chosen package.</td></tr>
+</tbody>
+</table>
+<p>Each of these services sees the phone's IP address, as every web server does, and applies its own privacy policy.</p>
+
+<h2>Extensions</h2>
+<p>An installed extension runs code written by its author and can read the pages it was granted access to. The app asks before an extension is installed and shows the access it requests.</p>
+
+<h2>Camera, microphone, location and speech</h2>
+<ul>
+<li>A website receives the camera, the microphone or the location only after it asks and the request is allowed. The choice can be changed per site.</li>
+<li>Location is used only while the app is in use.</li>
+<li>Speaking an address or a search uses speech recognition on the device. The audio is not sent to a server.</li>
+<li>Face ID is used to unlock private tabs. The app receives only the result, not the face data.</li>
+</ul>
+
+<h2>Signals sent to websites</h2>
+<p>With the Strict level, or when the switches are set under Custom, the app removes known tracking parameters from links and sends the Global Privacy Control signal to websites.</p>
+
+<h2>Changes and contact</h2>
+<p>Changes to this page are dated at the top. Questions can be raised through the <a href="support.html">support page</a>.</p>
+
+</main>
+<footer>
+<p>DuoBrowser is an independent project. It is not made or endorsed by Apple. iPhone is a trademark of Apple Inc.</p>
+<p>Page texts in the screenshots are from Wikipedia, licensed CC BY-SA 4.0, and from webkit.org.</p>
+</footer>
+</body>
+</html>
